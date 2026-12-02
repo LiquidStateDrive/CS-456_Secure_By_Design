@@ -1,0 +1,3 @@
+# Project dependencies (cross-platform)
+# Note: `sqlite3` is included in Python's standard library on Windows, macOS, and Linux.
+# Add any third-party packages below (e.g., flask, fastapi, pytest).

@@ -1,0 +1,9 @@
+[project]
+name = "cs456-todo-app"
+version = "0.1.0"
+description = "CS-456 Secure-by-Design To-Do list application"
+readme = "README.md"
+requires-python = ">=3.11"
+# Python's built-in `sqlite3` module is part of the standard library across
+# Windows, macOS, and Linux, so no external SQLite package is required here.
+dependencies = []
