@@ -30,3 +30,8 @@ To-Do list app
 |Response Measure|0% of login manipulation attempts are successful, and the only information returned to the user in an unsuccessful login attempt is that the attempt was unsuccessful|
 
 ## Security Requirements
+1. The server-side session store will remove session token after user has been inactive for 180 seconds
+2. The server-side session store will remove session token after user has logged out
+3. The server-side autentication module will require a password minimum length of 16 characters
+4. The server-side authentication module will parameterize user input for login
+5. 
