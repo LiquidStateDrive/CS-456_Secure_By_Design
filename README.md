@@ -1,8 +1,38 @@
 # CS-456 Secure-by-Design — To-Do List App
 
-## Python & SQLite Setup
+## Usage
 
-This project requires **Python 3.11+** and uses Python's built-in **`sqlite3`** standard library module (`import sqlite3`), so no separate SQLite PyPI package needs to be installed.
+### Running the app
+
+1. Activate Python venv using the instructions below
+2. Run the app with `python3 todo.py` (replace `python3` with just `python` on windows)
+3. Open in browser at `localhost:8000`
+
+### Example Accounts [username password]
+
+Admin:
+- admin VerySecurePassword
+
+Users:
+- RockToucher ILoveRocks
+
+### Admin notes
+
+#### Admin capabilities
+- Create and delete user accounts
+- View private user profiles
+
+#### Admin account creation
+New admin accounts through the command line with
+``` bash
+python3 todo.py --create-admin
+```
+or 
+``` bash
+python3 todo.py --grant-admin <username>
+```
+or though the admin page for an existing admin account.
+## Python & SQLite Setup
 
 Because `.venv/` contains OS-specific binaries and symlinks, it is excluded in `.gitignore`. Each developer creates their own local `.venv/` using the setup script for their operating system.
 
@@ -111,9 +141,7 @@ python -m pip install -r requirements.txt
 >
 > (If no third-party packages are listed in `requirements.txt` yet, `./scripts/setup_venv.sh` will automatically fall back to `--without-pip` so you can still create `.venv` and use `sqlite3`.)
 
----
-
-## Verifying SQLite & Managing Dependencies
+### Verifying SQLite & Managing Dependencies
 
 Once your `.venv` is activated, verify Python and `sqlite3`:
 
