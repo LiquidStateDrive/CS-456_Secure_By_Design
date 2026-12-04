@@ -1,5 +1,8 @@
 # Mini Group Project 2: Secure-by-Design & Adversarial Session Analysis – Part 1 (blue team)
 
+## Group Name:
+Pebble Wrestlers
+
 ## Group Members:
 - April Harmon
 - Ben Hilquist
@@ -34,3 +37,6 @@ To-Do list app
 2. The server-side session store will remove session token after user has logged out
 3. The server-side autentication module will require a password minimum length of 16 characters
 4. The server-side authentication module will parameterize user input for login
+
+## Github Link
+https://github.com/LiquidStateDrive/CS-456_Secure_By_Design.git 

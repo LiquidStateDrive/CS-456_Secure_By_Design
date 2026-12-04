@@ -15,6 +15,7 @@ Admin:
 
 Users:
 - RockToucher ILoveRocks
+- TeaLover wh1te$starwb3rry$basil$tea
 
 ### Admin notes
 
